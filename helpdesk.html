@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="CWA Help Desk Appointment">
+    <meta name="keywords" content="Help Desk, Appointment">
+    <meta name="author" content="Your Name">
+
+    <title>CWA Help Desk Appointment</title>
+</head>
+
+<body>
+
+    <!-- Clickable Logo -->
+    <a href="http://www.swin.edu.au" target="_blank">
+        <img src="images/logo.png" alt="Swinburne Logo" width="200">
+    </a>
+
+    <h1>CWA Help Desk Appointment</h1>
+
+    <p>
+        The Help Desk is located in ATC620. Open 10:30 to 19:00 Monday to Friday
+    </p>
+    <p>
+        Check Blackboard for when CWA tutors will be there.
+    </p>
+
+    <form action="#" method="post">
+
+        <!-- Student Details -->
+        <fieldset>
+            <legend>Student details</legend>
+
+            <label for="studentid">Student ID</label>
+            <input type="text" id="studentid" name="studentid"
+                required pattern="[0-9]{7,10}">
+            <br><br>
+
+            <label for="givenname">Given Name</label>
+            <input type="text" id="givenname" name="givenname"
+                required pattern="[A-Za-z]{1,15}">
+            
+            <label for="familyname">Family Name</label>
+            <input type="text" id="familyname" name="familyname"
+                required pattern="[A-Za-z]{1,15}">
+        </fieldset>
+
+        <br>
+
+        <!-- Unit -->
+        <fieldset>
+            <legend>Your unit</legend>
+
+            <label>
+                <input type="radio" name="unit" value="cos10006" required>
+                COS10006
+            </label>
+
+            <label>
+                <input type="radio" name="unit" value="cos10026">
+                COS10026
+            </label>
+
+            <label>
+                <input type="radio" name="unit" value="cos60007">
+                COS60007
+            </label>
+
+            <br><br>
+
+            <label for="tutor">Your Tutor</label>
+            <select id="tutor" name="tutor" required>
+                <option value="">Please Select</option>
+                <option value="john">John</option>
+                <option value="mary">Mary</option>
+                <option value="alex">Alex</option>
+            </select>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Issue -->
+        <fieldset>
+            <legend>Issue</legend>
+
+            <label>
+                <input type="checkbox" name="issue[]" value="html" checked="checked">
+                HTML
+            </label>
+
+            <label>
+                <input type="checkbox" name="issue[]" value="css">
+                CSS
+            </label>
+
+            <label>
+                <input type="checkbox" name="issue[]" value="javascript">
+                JavaScript
+            </label>
+
+            <label>
+                <input type="checkbox" name="issue[]" value="php">
+                PHP
+            </label>
+
+            <label>
+                <input type="checkbox" name="issue[]" value="mysql">
+                MySQL
+            </label>
+
+            <br><br>
+
+            <label for="description">Description of Issue</label><br>
+            <textarea id="description" name="description"
+                placeholder="Write description of your problem here..."
+                required></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Preferred Date / Time -->
+        <fieldset>
+            <legend>Preferred Date / Time</legend>
+
+            <label for="date">Date</label>
+            <input type="text" id="date" name="date"
+                placeholder="dd/mm/yyyy"
+                pattern="\d{2}/\d{2}/\d{4}" required>
+
+            <br><br>
+
+            <label for="time">Time</label>
+            <input type="text" id="time" name="time"
+                placeholder="00:00"
+                pattern="([01]?[0-9]|2[0-3]):[0-5][0-9]" required>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Book">
+        <input type="reset" value="Reset form">
+
+    </form>
+
+</body>
+</html>
